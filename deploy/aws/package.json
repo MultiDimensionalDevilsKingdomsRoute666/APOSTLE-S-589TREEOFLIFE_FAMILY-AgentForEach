@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@pulumi/aws": "7.48.0",
-    "@pulumi/pulumi": "^3.265.0",
+    "@pulumi/pulumi": "^3.280.0",
     "@pulumi/random": "^4.21.2"
   },
   "devDependencies": {
